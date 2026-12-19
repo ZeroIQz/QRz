@@ -1,5 +1,86 @@
 /* Tablet and mobile responsive rules for Sakuga manga layout */
 
+/* Compact 14" laptop viewports (e.g. 1280x720, 1536x730) with zero scroll */
+@media (max-height: 780px) and (min-width: 861px) {
+  .site-header {
+    padding-top: 6px;
+  }
+
+  .nav-bar {
+    min-height: 40px;
+    padding: 4px 10px;
+  }
+
+  .studio-main {
+    padding: 8px 0;
+    gap: 12px;
+  }
+
+  .panel-card {
+    padding: 10px 16px;
+  }
+
+  .section-row {
+    margin-bottom: 4px;
+  }
+
+  .type-panels-slot {
+    height: 152px;
+  }
+
+  [data-panel="vcard"] .field-grid {
+    gap: 4px 8px;
+  }
+
+  [data-panel="vcard"] sakuga-input::part(input) {
+    height: 30px;
+    font-size: 0.82rem;
+  }
+
+  .divider {
+    margin: 6px 0;
+  }
+
+  .color-pair-grid {
+    margin-top: 6px;
+  }
+
+  .swatch-row {
+    margin-top: 4px;
+  }
+
+  .swatch-btn {
+    width: 20px;
+    height: 20px;
+  }
+
+  .slider-pair-row {
+    margin-top: 6px;
+  }
+
+  .slider-slot {
+    padding: 4px 10px 0;
+  }
+
+  sakuga-slider {
+    margin: 18px 0 0;
+  }
+
+  sakuga-button::part(button) {
+    padding: 7px 14px;
+    font-size: 0.88rem;
+  }
+
+  .site-footer {
+    padding-bottom: 6px;
+  }
+
+  .footer-bar {
+    min-height: 36px;
+    padding: 3px 10px;
+  }
+}
+
 @media (max-width: 860px) {
   html,
   body {
